@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "大林慈濟醫院｜智慧緊急應變管理平台（演練）",
+  "short_name": "智慧應變",
+  "lang": "zh-Hant",
+  "start_url": "./?mode=staff",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f6f5",
+  "theme_color": "#143e48",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
